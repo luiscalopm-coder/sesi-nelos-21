@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ejemplo con Media Queries e Imágenes</title>
+  <style>
+    html {
+      font-size: 16px;
+    }
+
+    body {
+      font-size: 16px;
+      margin: 0;
+      padding: 0;
+    }
+
+    h1 {
+      font-size: 2rem;
+    }
+
+    div {
+      width: 100%;
+      padding: 20px;
+    }
+
+    .container {
+      background-color: rgb(223, 223, 223);
+      text-align: left;
+    }
+
+    .container-fluid {
+      background-color: rgb(255, 255, 255);
+      display: flex;
+      align-items: center;
+      gap: 15px;
+    }
+
+    .container img {
+      width: 200px;
+      margin-top: 10px;
+      border-radius: 8px;
+    }
+
+    .container-fluid img {
+      width: 150px;
+      border-radius: 8px;
+    }
+
+    @media (min-width: 576px) {
+      body {
+        background-color: #f0f8ff;
+      }
+    }
+
+    @media (min-width: 768px) {
+      body {
+        background-color: #e6f7ff;
+      }
+    }
+
+    @media (min-width: 992px) {
+      body {
+        background-color: #d1ecf1;
+      }
+    }
+
+    @media (min-width: 1200px) {
+      body {
+        background-color: #fff3cd;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Encabezado 1</h1>
+    <p>
+      Este es un párrafo dentro de un contenedor
+      con un ancho fijo que se ajusta.
+    </p>
+  </div>
+
+  <div class="container-fluid">
+    <img src="foto4.jpg" alt="Imagen a la izquierda del segundo encabezado">
+    <div>
+      <h1>Encabezado 2</h1>
+      <p>
+        Este es un párrafo dentro de un contenedor fluido
+        con una imagen a la izquierda.
+      </p>
+    </div>
+  </div>
+</body>
+</html>
